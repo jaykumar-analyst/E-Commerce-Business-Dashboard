@@ -28,6 +28,25 @@ An interactive Power BI e-commerce report built to explore business performance 
 - Interactive slicers
 - Page navigation
 
+## Download the Power BI report
+
+[Download the Power BI dashboard (.pbix)](project.pbix)
+
+GitHub cannot preview PBIX files in the browser. Download the file and open it with Microsoft Power BI Desktop.
+
+## Dataset
+
+The project uses six CSV files, described as synthetic sample data sourced from Kaggle:
+
+- [Customers.csv](data/Customers.csv)
+- [Data_Dictionary.csv](data/Data_Dictionary.csv)
+- [Exchange_Rates.csv](data/Exchange_Rates.csv)
+- [Products.csv](data/Products.csv)
+- [Sales.csv](data/Sales.csv)
+- [Stores.csv](data/Stores.csv)
+
+The original Kaggle dataset URL and redistribution licence have not been independently verified. Please check the source dataset's terms before reusing or redistributing the data.
+
 ## Dashboard screenshots
 
 ### Executive Overview
@@ -47,12 +66,6 @@ An interactive Power BI e-commerce report built to explore business performance 
 
 ### Report & Insight
 ![Report & Insight](images/Screenshot%202026-12-09%20114858.png)
-
-## Project files and data privacy
-
-The six dashboard screenshots and this documentation are included in this repository.
-
-The original Power BI report (.pbix) and six source CSV files are being kept out of this public repository for now. A review of the Customers.csv file found customer names, birthdays, city/state, and postal codes. The source dataset's redistribution licence has also not been independently verified. These files should only be added after personal information has been removed or anonymized and the dataset licence has been checked.
 
 ## Author
 
