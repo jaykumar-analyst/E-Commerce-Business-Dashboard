@@ -1,72 +1,113 @@
-# E-Commerce Business Dashboard — Power BI
+# E-Commerce Business Dashboard | Power BI
 
-## Project overview
+An interactive Power BI report for exploring e-commerce performance across products, customers, sales, and geography. The report is organized into six pages to help users navigate different business perspectives.
 
-An interactive Power BI e-commerce report built to explore business performance across six report pages.
+## Project Overview
 
-## Tools
+This project uses a set of six CSV files to build an interactive business intelligence report. It brings together sales, customer, product, store, and exchange-rate data to support visual analysis and business reporting.
 
-- Microsoft Power BI
-- DAX
-- Data visualization and interactive reporting
+**Tools:** Microsoft Power BI, DAX, CSV
 
-## Report pages
+## Report Pages
 
-1. **Executive Overview** — high-level business performance overview.
-2. **Product Analysis** — product, category, and brand analysis.
-3. **Customer Analysis** — customer-focused performance analysis.
-4. **Sales Analysis** — sales trends and performance.
-5. **Geography** — country and geographic performance analysis.
-6. **Report & Insight** — reporting findings and insights.
+| Page | Focus |
+|---|---|
+| Executive Overview | High-level business performance |
+| Product Analysis | Product, category, and brand performance |
+| Customer Analysis | Customer-focused analysis |
+| Sales Analysis | Sales trends and performance |
+| Geography | Geographic performance |
+| Report & Insight | Consolidated reporting and findings |
 
-## Dashboard features
+## Dashboard Features
 
-- KPI cards
+- KPI cards for at-a-glance monitoring
 - Revenue and profit trend visuals
 - Top 10 analysis
-- Category, brand, and country analysis
-- Interactive slicers
-- Page navigation
+- Product, category, brand, and country breakdowns
+- Interactive slicers and filters
+- Page navigation for exploring the report
 
-## Download the Power BI report
+## Screenshots
 
-[Download the Power BI dashboard (.pbix)](project.pbix)
-
-GitHub cannot preview PBIX files in the browser. Download the file and open it with Microsoft Power BI Desktop.
-
-## Dataset
-
-The project uses six CSV files, described as synthetic sample data sourced from Kaggle:
-
-- [Customers.csv](data/Customers.csv)
-- [Data_Dictionary.csv](data/Data_Dictionary.csv)
-- [Exchange_Rates.csv](data/Exchange_Rates.csv)
-- [Products.csv](data/Products.csv)
-- [Sales.csv](data/Sales.csv)
-- [Stores.csv](data/Stores.csv)
-
-The original Kaggle dataset URL and redistribution licence have not been independently verified. Please check the source dataset's terms before reusing or redistributing the data.
-
-## Dashboard screenshots
-
-### Executive Overview
+### 1. Executive Overview
 ![Executive Overview](images/Screenshot%202026-12-09%20114700.png)
 
-### Product Analysis
+### 2. Product Analysis
 ![Product Analysis](images/Screenshot%202026-12-09%20114732.png)
 
-### Customer Analysis
+### 3. Customer Analysis
 ![Customer Analysis](images/Screenshot%202026-12-09%20114754.png)
 
-### Sales Analysis
+### 4. Sales Analysis
 ![Sales Analysis](images/Screenshot%202026-12-09%20114816.png)
 
-### Geography
+### 5. Geography
 ![Geography](images/Screenshot%202026-12-09%20114836.png)
 
-### Report & Insight
+### 6. Report & Insight
 ![Report & Insight](images/Screenshot%202026-12-09%20114858.png)
+
+## Data Files
+
+The repository includes these six CSV files:
+
+| File | Purpose |
+|---|---|
+| [Customers.csv](data/Customers.csv) | Customer records |
+| [Data_Dictionary.csv](data/Data_Dictionary.csv) | Field and table definitions |
+| [Exchange_Rates.csv](data/Exchange_Rates.csv) | Currency exchange-rate data |
+| [Products.csv](data/Products.csv) | Product details |
+| [Sales.csv](data/Sales.csv) | Sales transaction data |
+| [Stores.csv](data/Stores.csv) | Store details |
+
+The dataset was described in the earlier project documentation as synthetic sample data sourced from Kaggle. The original Kaggle dataset URL and redistribution licence have not been independently verified. Check the source terms before reusing or redistributing the data.
+
+## Download and Open the Report
+
+[Download the Power BI report (.pbix)](project.pbix)
+
+GitHub does not render PBIX files in the browser. Download the report and open it using Microsoft Power BI Desktop. If prompted, confirm the CSV file locations and refresh the data connections.
+
+## Analysis Workflow
+
+1. Review the supplied CSV files and data dictionary.
+2. Load the data into Power BI.
+3. Review table relationships and prepare the data model.
+4. Create DAX measures for business calculations.
+5. Build report pages for executive, product, customer, sales, and geographic analysis.
+6. Add slicers, filters, and navigation to support interactive exploration.
+7. Review the visuals and communicate findings through the report.
+
+## Repository Structure
+
+```
+E-Commerce-Business-Dashboard/
+├── data/
+│   ├── Customers.csv
+│   ├── Data_Dictionary.csv
+│   ├── Exchange_Rates.csv
+│   ├── Products.csv
+│   ├── Sales.csv
+│   └── Stores.csv
+├── images/
+│   └── dashboard screenshots
+├── project.pbix
+├── .gitignore
+└── README.md
+```
+
+## What This Project Demonstrates
+
+- Building an interactive Power BI report
+- Organizing and exploring multiple related data tables
+- Creating DAX-based business calculations
+- Presenting KPIs and trends through visualizations
+- Designing report navigation and interactive filters
+- Communicating business performance from multiple perspectives
 
 ## Author
 
-Jaykumar Patel — [GitHub profile](https://github.com/jaykumar-analyst)
+**Jaykumar Patel**  
+Aspiring Data Analyst  
+[GitHub Profile](https://github.com/jaykumar-analyst)
