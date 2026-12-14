@@ -61,7 +61,7 @@ The repository includes these six CSV files:
 | [Sales.csv](data/Sales.csv) | Sales transaction data |
 | [Stores.csv](data/Stores.csv) | Store details |
 
-The dataset was described in the earlier project documentation as synthetic sample data sourced from Kaggle. The original Kaggle dataset URL and redistribution licence have not been independently verified. Check the source terms before reusing or redistributing the data.
+The data is the [Global Electronics Retailer dataset from Maven Analytics](https://mavenanalytics.io/data-playground/global-electronics-retailer), sourced from Microsoft. Maven describes the business as fictitious and lists the dataset licence as Public Domain. The CSV files include customer names, locations, and birthdays as part of the fictional sample records. Keep the original source attribution when reusing the dataset.
 
 ## Download and Open the Report
 
